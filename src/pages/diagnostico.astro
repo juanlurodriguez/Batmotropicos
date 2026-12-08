@@ -308,7 +308,7 @@ const BOOKING_URL = 'https://cal.eu/batmotropicos/diagnostico';
               <div class="dg-field dg-field--full">
                 <label for="dg-cargo">Cargo o responsabilidad</label>
                 <select id="dg-cargo" name="cargo">
-                  <option value="">— Elige una opción —</option>
+                  <option value="">Elige una opción</option>
                   <option>Dirección / gerencia</option>
                   <option>RRHH / talento</option>
                   <option>Responsable de departamento</option>
@@ -383,7 +383,7 @@ const BOOKING_URL = 'https://cal.eu/batmotropicos/diagnostico';
             <p class="dg-res-support">
               La llamada dura 20 minutos y se genera automáticamente con enlace de Google Meet.
             </p>
-            <p class="dg-res-confirm">✓ Ya tenemos tus datos — te contactaré en menos de 24 h laborables.</p>
+            <p class="dg-res-confirm">✓ Ya tenemos tus datos. Te contactaré en menos de 24 h laborables.</p>
           </div>
 
           <a href="/catalogo" class="dg-res-quiet">Explorar el catálogo completo</a>
@@ -828,7 +828,7 @@ const BOOKING_URL = 'https://cal.eu/batmotropicos/diagnostico';
       equipo: {
         area: 'Bienestar y formación para el equipo del hotel',
         plan: 'Programa Equipo Hotel',
-        why: 'En un hotel el desgaste es físico y mental a la vez: housekeeping y cocina acumulan sobrecarga, y recepción y sala sostienen la presión del cliente. Cuidar al equipo por departamentos reduce absentismo y rotación — y buena parte puede encajar como formación bonificable.',
+        why: 'En un hotel el desgaste es físico y mental a la vez: housekeeping y cocina acumulan sobrecarga, y recepción y sala sostienen la presión del cliente. Cuidar al equipo por departamentos reduce absentismo y rotación, y buena parte puede encajar como formación bonificable.',
         acciones: ['Ergonomía y prevención de sobrecargas por departamento', 'Gestión del estrés en temporada alta', 'Plan formativo anual con posible encaje FUNDAE'],
       },
       huespedes: {
@@ -1082,7 +1082,7 @@ const BOOKING_URL = 'https://cal.eu/batmotropicos/diagnostico';
       });
       var extra = document.getElementById('dg-res-extra');
       if (answers.hotelFocoKey && answers.hotelFocoKey !== 'todo') {
-        extra.textContent = 'Las tres líneas — equipo, huéspedes y experiencias corporativas — se pueden combinar en un mismo programa. En la llamada lo vemos sobre vuestros espacios y temporada.';
+        extra.textContent = 'Las tres líneas (equipo, huéspedes y experiencias corporativas) se pueden combinar en un mismo programa. En la llamada lo vemos sobre vuestros espacios y temporada.';
         extra.hidden = false;
       } else if (!answers.hotelFocoKey && answers.sector === 'Hostelería y turismo') {
         extra.textContent = 'Además, para hostelería existe un programa específico de prevención: ergonomía, autocuidado físico y hábitos saludables aplicados a los puestos del sector.';

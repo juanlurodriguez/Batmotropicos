@@ -60,7 +60,7 @@ export const teamBuilding: TeamBuildingExperience[] = [
     dur: '2–3h',
     group: 'cohesion',
     objetivo: 'Expresión, distensión y conexión',
-    desc: 'Espacio de creación colectiva —cerámica, arte, escritura u otras disciplinas— que favorece la expresión personal y el encuentro fuera del contexto habitual de trabajo.',
+    desc: 'Espacio de creación colectiva (cerámica, arte, escritura u otras disciplinas) que favorece la expresión personal y el encuentro fuera del contexto habitual de trabajo.',
     extra: true,
   },
 

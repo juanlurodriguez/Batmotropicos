@@ -111,7 +111,7 @@ export const catalogo: CatalogCategory[] = [
       { name: 'Jornada de bienestar corporativo', dur: 'Medio día' },
       { name: 'Dinámicas de cohesión y activación de equipo', dur: 'Sesión' },
       { name: 'Reto de comunicación en equipo', dur: 'Sesión' },
-      { name: 'La Fábrica de Ideas — taller de innovación colaborativa', dur: 'Jornada' },
+      { name: 'La Fábrica de Ideas: taller de innovación colaborativa', dur: 'Jornada' },
       { name: 'Escape room corporativo', dur: 'Sesión', extra: true },
       { name: 'MasterChef corporativo, concursos de cocina y paellas', dur: 'Medio día', extra: true },
       { name: 'Pádel corporativo', dur: 'Medio día', extra: true },
@@ -145,7 +145,7 @@ export const catalogo: CatalogCategory[] = [
     // Nota interna (no visible): LGTBI se enmarca como igualdad, no discriminación
     // y protocolos frente al acoso en el entorno laboral — no como bienestar emocional.
     items: [
-      { name: 'Prevención de riesgos laborales — básico y específico por puesto', dur: 'Según normativa' },
+      { name: 'Prevención de riesgos laborales: básico y específico por puesto', dur: 'Según normativa' },
       { name: 'Igualdad, diversidad, inclusión LGTBI y prevención del acoso laboral', dur: 'Según plan' },
       { name: 'Manipulación de alimentos e información sobre alérgenos', dur: 'Jornada' },
       { name: 'Primeros auxilios, soporte vital básico y DEA', dur: 'Jornada' },
@@ -185,7 +185,7 @@ export const catalogo: CatalogCategory[] = [
       { name: 'Psicología y apoyo emocional en empresa', dur: 'Recurrente' },
       { name: 'Yoga, pilates y movilidad en la empresa', dur: 'Recurrente' },
       { name: 'Pausas activas y recuperación física', dur: 'Recurrente' },
-      { name: 'Punto de bienestar — intervención puntual en campaña', dur: 'Puntual' },
+      { name: 'Punto de bienestar: intervención puntual en campaña', dur: 'Puntual' },
     ],
   },
   {
