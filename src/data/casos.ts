@@ -39,7 +39,7 @@ export const casos: Caso[] = [
     estado: 'publicado',
     objetivo: 'Reducir la carga física del equipo de pisos: hombro, espalda y agotamiento.',
     accion:
-      'Semana del Housekeeping: formación práctica en autocuidado preventivo, higiene postural y calentamiento para 73 personas. Programa piloto de salud laboral.',
+      'Semana del Housekeeping: formación práctica en autocuidado preventivo, higiene postural y calentamiento en cuatro talleres con el equipo de pisos, valorados con un 4,87 sobre 5 (52 respuestas). Programa piloto de salud laboral.',
     feedback:
       'Mac Hotels lo compartió públicamente como programa piloto de salud laboral para su equipo de Pisos y Servicios Técnicos.',
     videoSrc: '/assets/casos/club-mac-housekeeping.mp4',
